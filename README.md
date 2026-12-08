@@ -18,4 +18,12 @@ Frontend Engineer passionate about building great web experiences.
 
 🌐 **Website:** [timchen0607.github.io](https://timchen0607.github.io/)
 
+---
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/timchen0607/timchen0607/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/timchen0607/timchen0607/output/github-snake.svg" />
+  <img alt="GitHub contribution snake animation" src="https://raw.githubusercontent.com/timchen0607/timchen0607/output/github-snake.svg" />
+</picture>
+
 _Always curious. Always learning. Always building._ 🚀
