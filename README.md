@@ -4,7 +4,7 @@
 
 Frontend Engineer passionate about building great web experiences.
 
-- 💻 Experienced in Angular and Vue.js.
+- 💻 Experienced in Angular (NgRx) and Vue.js.
 - 🌱 Exploring frontend architecture and software design.
 - 🤖 Leveraging AI tools (ChatGPT, Claude Code, GitHub Copilot) to boost development efficiency.
 - 🧠 Always curious about how things work and why they're designed that way.
@@ -13,7 +13,7 @@ Frontend Engineer passionate about building great web experiences.
 
 熱愛前端開發，持續探索更好的軟體設計與工程實踐。
 
-- 💻 具備 Angular、Vue.js 開發經驗。
+- 💻 具備 Angular（NgRx）、Vue.js 開發經驗。
 - 🌱 持續精進前端架構與軟體設計。
 - 🤖 善用 AI 工具（ChatGPT、Claude Code、GitHub Copilot）輔助開發，提升效率與程式品質。
 - 🧠 不只追求完成需求，更重視理解技術背後的原理與設計思維。
@@ -22,7 +22,7 @@ Frontend Engineer passionate about building great web experiences.
 
 ### 🛠️ Tech Stack｜技術棧
 
-[![Tech Stack](https://skillicons.dev/icons?i=angular,vue,ts,js,html,css,git,vscode)](https://skillicons.dev)
+[![Tech Stack](https://skillicons.dev/icons?i=angular,vue,ts,js,html,css,sass,tailwind,bootstrap,jest,git,vscode)](https://skillicons.dev)
 
 ### 📫 Find Me｜聯絡我
 
